@@ -1,0 +1,59 @@
+﻿@using Harmony.Persistence.Entity.Entities;
+@model Users;
+
+
+@{
+    ViewData["Title"] = "Form Register";
+    bool editMode = Model != null && Model.Id != 0;
+}
+
+<div class="fondoReg">
+    
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-4 offset-4">
+            <img src="~/img/logo-color-fondoOscuro.png" class="rounded mx-auto d-block logo" />
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="text-center fw-bold">@(editMode ? $"Editando al usuario: {Model.Name}" : "Registra un nuevo usuario")</h4>
+                </div>
+                <div class="card-body shadow-sm">
+                    <form type="post" asp-controller="User" asp-action="@(editMode ? "Edit":"Register")" )>
+                        @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label ">Nombre:</label>
+                            <input asp-for="Name" type="text" class="form-control" placeholder="Escriba su nombre:" \>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="LastName" class="form-label ">Apellido:</label>
+                            <input asp-for="LastName" class="form-control" placeholder="Escriba su apellido:" />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="UserName" class="form-label ">Usuario:</label>
+                            <input asp-for="UserName" type="text" class="form-control" placeholder="Escriba su usuario:" />
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Email" class="form-label ">Correo Electrónico:</label>
+                            <input asp-for="Email" type="email" class="form-control" placeholder="Escriba su correo electrónico:" \>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="PhoneNumber" class="form-label">Número de Teléfono:</label>
+                            <input asp-for="PhoneNumber" type="tel" class="form-control" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="Escriba su número de teléfono:" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="Password" class="form-label ">Contraseña:</label>
+                            <input asp-for="Password" type="password" class="form-control" placeholder="Escriba su contraseña:" \>
+                        </div>
+                        <input type="hidden" asp-for="Id" />
+                        <div class="mt-2">
+                            <button asp-route-id="@Model.Id" type="submit" class="float-end btn btn-success ms-2">@(editMode ? "Editar" : "Crear")</button>
+                            <a asp-controller="User" asp-action="Login" class="float-end btn btn-danger">Cancelar</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>

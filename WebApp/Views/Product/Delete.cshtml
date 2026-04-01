@@ -1,0 +1,21 @@
+﻿@using Harmony.Persistence.Entity.Entities
+@model Product;
+
+@{
+    ViewData["Title"] = "Elim";
+}
+
+<div class="container-fluid col-4 offset-4">
+    <div class="card row">
+        <div class="card-header text-center" style="background-color: #1A1D39;>
+            <strong>Do wish to remove @Model.Name</strong>
+        </div>
+        <div class="card-body">
+            <form type="post" asp-controller="Product" asp-action="DeletePost">
+                <input type="hidden" asp-for="Id" />
+                <button type="submit" class="btn btn-danger float-end ms-2">Remove</button>
+                <a asp-controller="Product" asp-action="Index" class="btn btn-warning float-end">Go Back</a>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,40 @@
+﻿@using Harmony.Persistence.Entity.Entities;
+@model Users;
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<script src="https://kit.fontawesome.com/7302c44b99.js" crossorigin="anonymous"></script>
+
+<div class="container-fluid fondo">
+    <div class="col-4 offset-4">
+        <div class="row">
+            <img src="~/img/logo-color-fondoOscuro.png" class="rounded mx-auto d-block logo" />
+
+
+            <div class="card">
+                <div class="card-header">
+                    <h4 class="fw-bold text-center" >Iniciar Sesión</h4>
+                </div>
+                <form method="post" asp-controller="User" asp-action="LogIn">
+                    <div class="card-body">
+                        @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+                        <div class="mb-2">
+                            <label asp-for="UserName" class="form-label">Usuario:</label>
+                            <input asp-for="UserName" type="text" class="form-control mb-2" placeholder="Inserte su usuario:" />
+                        </div>
+                        <div class="mb-2">
+                            <label asp-for="Password" class="form-label">Contraseña:</label>
+                            <input asp-for="Password" type="password" class="form-control" placeholder="Inserte su contraseña:" />
+                        </div>
+                        <div>
+                            <button type="submit" class="btn btn-outline-info float-end m-2"><i class="fa-solid fa-right-to-bracket"></i></button>
+                        </div>
+                        <a asp-controller="User" asp-action="Register" class="link-primary">¿Aún no tienes cuenta?</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

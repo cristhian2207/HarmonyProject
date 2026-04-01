@@ -1,0 +1,26 @@
+﻿
+.fondo {
+    position: absolute;
+    top: 48.450px;
+    left: 0;
+    width: 100%;
+    height: calc(100% - 48.450px);
+    background-image: url('../img/fondo.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.fondoReg {
+    background-image: url('../img/fondo.png');
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: 0px 48.450px;
+    width: 100%;
+    position: absolute;
+    top: 48.450px;
+}
+
+.row {
+    margin-bottom: 70px;
+}

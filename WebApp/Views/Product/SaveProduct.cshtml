@@ -1,0 +1,53 @@
+﻿@using Harmony.Persistence.Entity.Entities
+@model Product;
+
+@{
+    bool editMode = Model != null && Model.Id != 0;
+    ViewData["Title"] = "SaveProduct";
+}
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-4 offset-4">
+            <div class="card">
+                <div class="card-header text-center text-light" style="background-color: #1A1D39;">
+                   
+                    <strong>@(editMode ? $"Edit your product {Model.Name}" : "Create a new Product")</strong>
+
+                    <strong>Create a new product</strong>
+                </div>
+                <div class="card-body shadow-sm">
+                    <form type="post" asp-controller="Product" asp-action=@(editMode ? "Edit":"SaveProduct")>
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label ">Name:</label>
+                            <input asp-for="Name" type="text" class="form-control" placeholder="Insert a Name" \>
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Description" class="form-label ">Description:</label>
+                            <textarea asp-for="Description" class="form-control"></textarea>
+                            <span asp-validation-for="Description" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="ImagePath" class="form-label ">Type the URL:</label>
+                            <input asp-for="ImagePath" type="text" class="form-control"\>
+                            <span asp-validation-for="ImagePath" class="text-danger"></span>
+                        </div>
+                        <div class="mb-3">
+                            <label asp-for="Price" class="form-label ">Type in a price:</label>
+                            <input asp-for="Price" type="number" class="form-control" placeholder="Insert a Name" \>
+                            <span asp-validation-for="Price" class="text-danger"></span>
+                        <div/> 
+
+                        <input type="hidden" asp-for="Id"/>
+
+                        <div class="mt-2">
+                            <button type="submit" class="btn btn-outline-primary float-end ms-3">CREATE</button>
+                            <a asp-action="Index" class="btn btn-outline-danger float-end">BACK</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

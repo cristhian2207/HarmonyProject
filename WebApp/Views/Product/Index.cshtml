@@ -1,0 +1,113 @@
+﻿@using Harmony.Persistence.Entity.Entities
+@model List<Product>;
+
+@{
+    ViewData["Title"] = "HomeProducts";
+    <script src="https://kit.fontawesome.com/7302c44b99.js" crossorigin="anonymous"></script>
+
+}
+
+<body>
+
+    <h2 class="text-center mb-4">~ Administrador de productos ~</h2>
+
+
+    @if (!Model.Any())
+    {
+        <div class="row mb-3">
+            <div class="col-3 offset-sm-9">
+                <a asp-action="SaveProduct" class="btn btn-outline-primary"><i class="fa-solid fa-folder-plus">Añadir Producto</i></a>
+            </div>
+        </div>
+        <div class="alert alert-danger alert-dismissible">
+            <button class="btn-close"></button>
+            <strong>No se encontrarón productos en el inventario</strong>
+        </div>
+
+    }
+    else
+    {
+        <div class="container-fluid">
+            <div class="card">
+
+                <div class="card-body">
+
+                    <form method="post" asp-controller="Product" asp-action="GetInputFilter" class="blue-border card card-sm mb-4 col-6 offset-3">
+                        <div class="card-body row no-gutters align-items-center">
+                            <div class="col">
+                                <input class="form-control form-control-borderless"
+                                       type="search" name="ProductName" placeholder="Inserte un producto">
+                            </div>
+                            <div class="col-auto">
+                                <button class="btn btn-lg btn-primary" type="submit">Buscar</button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <div class="row mb-3">
+                        <div class="col-3 offset-sm-9">
+                            <a asp-action="SaveProduct" class="btn btn-outline-primary"><i class="fa-solid fa-folder-plus"></i></a>
+                        </div>
+                    </div>
+                    <div class="row">
+
+                        @foreach (Product item in Model)
+                        {
+                            <div class="col-md-3">
+                                <div class=" cardproduct card h-100">
+                                    <img src="@item.ImagePath" class=" imgproduct card-img-top img-fluid" alt="Producto">
+                                    <div class="card-body">
+                                        <h5 class="card-title">@item.Name</h5>
+                                        <p class="card-text">
+                                            @item.Description
+                                        </p>
+                                    </div>
+                                    <div>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <div class="btn-group m-3">
+                                                <a asp-controller="Product" asp-action="Delete" asp-route-id="@item.Id" class="btn btn-outline-danger m-2"><i class="fa-solid fa-trash-can"></i></a>
+                                                <a asp-controller="Product" asp-action="Edit" asp-route-id="@item.Id" class="btn btn-outline-warning m-2"><i class="fa-solid fa-pen"></i></a>
+                                            </div>
+                                            <small class="price-amount text-body-secondary fw-bold fs-5 m-2">$@item.Price</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</body>
+
+<style>
+    /* SECCION PARA LOS CARDVIEW */
+    .card {
+        border-radius: 20px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+    }
+
+    .cardproduct:hover {
+        transform: translateY(-5px);
+        box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .body {
+        font-family: "Josefin Sans", sans-serif;
+    }
+
+    .card imgproduct {
+        border-radius: 20px 20px 0 0;
+        width: 100%;
+        display : block;
+    }
+
+    .price-amount {
+        color: #2ecc71;
+    }
+
+</style>
+
+

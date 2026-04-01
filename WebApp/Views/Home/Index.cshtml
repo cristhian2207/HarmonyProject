@@ -1,0 +1,341 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+    <!-- Portada de la Página -->
+
+<div class="portada p-0">
+    <img id="imgPortada" class="d-block w-100" src="~/img/portada.png" alt="Fotografía de Portada.">
+</div>
+
+<div class="content-wrapper">
+        <!-- Servicios a ofrecer -->
+    <div class="services-section">
+        <section id="services" class="container my-5">
+            <h2 class="text-center mb-4">~ Servicios a Ofrecer ~</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="~/img/limpieza hogar.jpg" class="card-img-top img-fluid" alt="Limpieza del hogar">
+                        <div class="card-body">
+                            <h5 class="card-title">Limpieza del hogar</h5>
+                            <p class="card-text">
+                                Servicio de limpieza integral para el hogar. Incluye limpieza de todas las áreas, desde la cocina hasta los baños.
+                            </p>
+                            <button type="button" class="btn btn-custom-color" data-bs-toggle="modal" data-bs-target="#serviceModal3">
+                                Leer más
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="~/img/limpieza-de-oficinas.jpg" class="card-img-top img-fluid" alt="Limpieza de oficinas">
+                        <div class="card-body">
+                            <h5 class="card-title">Limpieza de oficinas</h5>
+                            <p class="card-text">
+                                Servicio de limpieza especializado para oficinas y espacios comerciales. Garantizamos un ambiente limpio y ordenado para su negocio.
+                            </p>
+                            <button type="button" class="btn btn-custom-color" data-bs-toggle="modal" data-bs-target="#serviceModal3">
+                                Leer más
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="~/img/limpieza de cristales.png" class="card-img-top img-fluid" alt="Limpieza de cristales">
+                        <div class="card-body">
+                            <h5 class="card-title">Limpieza de cristales</h5>
+                            <p class="card-text">
+                                Servicio de limpieza especializado en limpiar y mantener los cristales y ventanas de su hogar u oficina impecables.
+                            </p>
+                            <button type="button" class="btn btn-custom-color" data-bs-toggle="modal" data-bs-target="#serviceModal3">
+                                Leer más
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+
+    <!-- Modales de servicios -->
+    <!-- Modal 1 -->
+    <div class="modal fade" id="serviceModal1" tabindex="-1" aria-labelledby="serviceModal1Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="serviceModal1Label">Limpieza del Hogar</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="~/img/limpieza hogar.jpg" class="img-fluid rounded border border-3" alt="Limpieza del hogar">
+                    <br />
+                    <br />
+                    <p>¡Transforma tu hogar en un lugar impecable! Nuestro servicio de limpieza integral incluye una profunda limpieza de todas las áreas, desde la cocina hasta los baños, dejando tu hogar reluciente y fresco.</p>
+                    <div class="price">
+                        <p class="price-label">Precio:</p>
+                        <p class="price-amount">RD$ 1,500</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="modal fade" id="serviceModal2" tabindex="-1" aria-labelledby="serviceModal2Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="serviceModal2Label">Limpieza de Oficinas</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="~/img/limpieza-de-oficinas.jpg" class="img-fluid rounded border border-3" alt="Limpieza de oficinas">
+                    <br />
+                    <br />
+                    <p>¡Mantén tu espacio de trabajo impecable y profesional! Con nuestro servicio de limpieza especializado para oficinas y espacios comerciales, garantizamos un entorno limpio, ordenado y propicio para el éxito de tu negocio.</p>
+                    <div class="price">
+                        <p class="price-label">Precio:</p>
+                        <p class="price-amount">RD$ 2,000</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal fade" id="serviceModal3" tabindex="-1" aria-labelledby="serviceModal3Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="serviceModal3Label">Limpieza de Cristales</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="~/img/limpieza de cristales.png" class="img-fluid rounded border border-3" alt="Limpieza de cristales">
+                    <br />
+                    <br />
+                    <p>¡Dale a tus cristales un brillo excepcional! Nuestro servicio de limpieza especializado se encarga de dejar tus ventanas y cristales impecables, proporcionándote una vista clara y brillante en tu hogar u oficina.</p>
+                    <div class="price">
+                        <p class="price-label">Precio:</p>
+                        <p class="price-amount">RD$ 800</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Información sobre empleados -->
+
+    <div class="employees-section">
+        <div class="section-content">
+            <section id="employees" class="container my-5">
+                <h2 class="text-center mb-4">~ Empleados ~</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="~/img/empleado1.png" class="card-img-top img-fluid" alt="Empleado 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Lizmadia Flores</h5>
+                                <p class="card-text">
+                                    Lizmadia es una empleada dedicada y profesional con años de experiencia en la industria de la limpieza. Es conocida por su atención meticulosa a los detalles y su capacidad para resolver problemas de manera eficiente. Siempre se esfuerza por superar las expectativas del cliente y garantizar un entorno limpio y saludable para todos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="~/img/empleado2.jpg" class="card-img-top img-fluid" alt="Empleado 2">
+                            <div class="card-body">
+                                <h5 class="card-title">Carla Herrera</h5>
+                                <p class="card-text">
+                                    Carla es una persona amable y comprometida con la satisfacción del cliente. Con una habilidad innata para la organización y la eficiencia, se asegura de que cada tarea de limpieza se realice a la perfección. Su actitud positiva y su atención al detalle son apreciadas por todos los clientes.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="~/img/empleado3.jpg" class="card-img-top img-fluid" alt="Empleado 3">
+                            <div class="card-body">
+                                <h5 class="card-title">Michael López</h5>
+                                <p class="card-text">
+                                    Michael es un empleado excepcional con una pasión por la limpieza y la organización. Su enfoque meticuloso y su habilidad para resolver problemas lo convierten en una parte invaluable de nuestro equipo. Siempre está dispuesto a ir más allá para garantizar un entorno impecable.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <br>
+                <br>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="~/img/empleado4.jpg" class="card-img-top img-fluid" alt="Empleado 4">
+                            <div class="card-body">
+                                <h5 class="card-title">John Mojica</h5>
+                                <p class="card-text">
+                                    John es un miembro valioso de nuestro equipo, conocido por su ética de trabajo incansable y su habilidad para completar cualquier tarea de limpieza con excelencia. Su dedicación y experiencia son evidentes en cada proyecto que emprende, y siempre se esfuerza por superar las expectativas del cliente.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="~/img/empleado5.png" class="card-img-top img-fluid" alt="Empleado 5">
+                            <div class="card-body">
+                                <h5 class="card-title">Edwin Vicente</h5>
+                                <p class="card-text">
+                                    Edwin es conocido por su enfoque meticuloso y su habilidad para abordar cualquier desafío de limpieza con confianza. Su actitud positiva y su disposición para aprender hacen que sea un placer trabajar con él. Siempre busca oportunidades para mejorar y superar las expectativas del cliente.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <img src="~/img/empleado6.jpg" class="card-img-top img-fluid" alt="Empleado 6">
+                            <div class="card-body">
+                                <h5 class="card-title">Leslie De Los Santos</h5>
+                                <p class="card-text">
+                                    Leslie es una empleada apasionada por su trabajo, conocida por su atención al detalle y su habilidad para abordar cualquier tarea con entusiasmo. Su enfoque profesional y su actitud positiva la convierten en una parte valiosa de nuestro equipo. Siempre está dispuesta a ir más allá para garantizar la satisfacción del cliente.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            </div>
+    </div>
+
+
+
+
+    <!-- Valores -->
+    <section id="values" class="container my-5">
+        <h2 class="text-center mb-4">~ Nuestros Valores ~</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="~/img/armonia.jpg" class="card-img-top img-fluid" alt="Armonia">
+                    <div class="card-body">
+                        <h5 class="card-title">Armonía</h5>
+                        <p class="card-text">
+                            En nuestra empresa, la armonía es clave. Valoramos y fomentamos un ambiente de respeto mutuo entre nuestros clientes, empleados y la comunidad en general.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="~/img/excelencia.jpg" class="card-img-top img-fluid" alt="Excelencia">
+                    <div class="card-body">
+                        <h5 class="card-title">Excelencia</h5>
+                        <p class="card-text">
+                            Buscamos la excelencia en todo lo que hacemos. Valoramos la diversidad y tratamos a todos nuestros clientes y empleados con respeto y dedicación.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="~/img/honestidad.jpg" class="card-img-top img-fluid" alt="Honestidad">
+                    <div class="card-body">
+                        <h5 class="card-title">Honestidad</h5>
+                        <p class="card-text">
+                            En nuestra empresa, la honestidad es fundamental. Nos comprometemos a brindar un servicio transparente y sincero en todo momento.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Testimonios de clientes -->
+
+    <div class="testimonials-section">
+        <div class="section-content">
+
+            <section id="testimonials" class="container my-5">
+                <h2 class="text-center mb-4">~ Testimonios ~</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="~/img/test1.jpg" class="card-img-top" alt="Cliente 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Juan Jiménez</h5>
+                                <p class="card-text">¡El servicio de limpieza que ofrecen es excepcional! Siempre puntual y con resultados impecables. Recomiendo encarecidamente.</p>
+                                <div>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-muted">&#9733;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="~/img/test2.jpeg" class="card-img-top" alt="Cliente 2">
+                            <div class="card-body">
+                                <h5 class="card-title">María Torres</h5>
+                                <p class="card-text">Estoy muy contenta con el trabajo de limpieza que realizaron en mi oficina. Profesionales, eficientes y amables. ¡Gracias!</p>
+                                <div>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-muted">&#9733;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card">
+                            <img src="~/img/test3.jpeg" class="card-img-top" alt="Cliente 3">
+                            <div class="card-body">
+                                <h5 class="card-title">Juana Del Carmen</h5>
+                                <p class="card-text">Contraté su servicio de limpieza para mi hogar y quedé muy impresionado. ¡El lugar nunca había estado tan limpio! Definitivamente los volveré a contratar.</p>
+                                <div>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                    <span class="text-warning">&#9733;</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+     </div>
+
+
+</div>
+
+
+
+<!-- Scripts de Bootstrap y jQuery -->
+<script src="https://cdn.jsdelivr.net/npm/popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
+
+
+
